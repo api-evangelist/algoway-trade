@@ -64,13 +64,39 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-AlgoWay is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+AlgoWay (algoway.trade) is a trading automation service that receives webhook signals, such as TradingView alerts, Telegram signals and custom JSON payloads, and routes them as orders to connected broker and cryptocurrency exchange accounts, including MetaTrader 5, TradeLocker, cTrader and DXtrade. A payload carries the symbol, order action, volume, order type, stop loss, take profit and trading mode. The owner also lists two public helper APIs, a webhook JSON validator and a webhook safety check, with documentation at docs.algoway.trade.
 
-**Areas:** Company
+**Areas:** Company · Trading APIs · Trading Automation · Webhooks · Financial Services · Brokers · Cryptocurrency · TradingView
 
 ## AlgoWay on APIs.io
 
 Everything profiled for AlgoWay is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/algoway-trade/](https://apis.io/providers/algoway-trade/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [AlgoWay Webhook Signal API](https://apis.io/apis/algoway-trade/algoway-webhook-signal-api/) — Webhook intake that accepts TradingView alerts, Telegram signals and custom JSON payloads (ticker, order_action, order_contracts, order_type, price,…
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AlgoWay Domain Security](https://apis.io/security/algoway-trade/algoway-trade-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [AlgoWay Plans Pricing](https://apis.io/plans/algoway-trade/algoway-trade-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [AlgoWay Rate Limits](https://apis.io/rate-limits/algoway-trade/algoway-trade-rate-limits/)
 
 ## Where to find this API
 
@@ -78,10 +104,55 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://algoway.trade/)
 - [Documentation](https://docs.algoway.trade/)
+- [GitHub](https://github.com/Algoway)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/algoway-trade/](https://apis.io/providers/algoway-trade/).
+**Kin Score 10.2** — minimal · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 53.6 |
+| Contract quality | 0.0 |
+| Contract governance | 0.0 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 9.5 |
+| Access clarity | 23.0 |
+
+**Agent readiness 8.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | — |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | — |
+| Idempotency | — |
+| Error Semantics | documented (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 5.6** — Securities & Market Data
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/algoway-trade/](https://apis.io/providers/algoway-trade/).
 
 ## How this profile is made
 

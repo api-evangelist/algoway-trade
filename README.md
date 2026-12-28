@@ -66,7 +66,7 @@
 
 AlgoWay (algoway.trade) is a trading automation service that receives webhook signals, such as TradingView alerts, Telegram signals and custom JSON payloads, and routes them as orders to connected broker and cryptocurrency exchange accounts, including MetaTrader 5, TradeLocker, cTrader and DXtrade. A payload carries the symbol, order action, volume, order type, stop loss, take profit and trading mode. The owner also lists two public helper APIs, a webhook JSON validator and a webhook safety check, with documentation at docs.algoway.trade.
 
-**Areas:** Company · Trading APIs · Trading Automation · Webhooks · Financial Services · Brokers · Cryptocurrency · TradingView
+**Areas:** Company · Trading APIs · Trading Automation · Webhook · Financial Services · Brokerage · Cryptocurrency · TradingView
 
 ## AlgoWay on APIs.io
 
@@ -108,7 +108,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 10.2** — minimal · rubric 0.30.0 · scored 2026-12-24
+**Kin Score 10.6** — minimal · rubric 0.43.0 · scored 2026-12-27
 
 | Facet | Score |
 |---|---|
@@ -116,17 +116,17 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
-| Developer ergonomics | 9.5 |
+| Developer ergonomics | 9.3 |
 | Access clarity | 23.0 |
 
-**Agent readiness 8.3** — agent-aware
+**Agent readiness 5.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | documented (partial credit) |
@@ -149,8 +149,16 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
 
-**Regulatory alignment 5.6** — Securities & Market Data
+**Regulatory alignment 8.4** — Securities & Market Data
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/algoway-trade/](https://apis.io/providers/algoway-trade/).
 
